@@ -1,0 +1,23 @@
+{
+  "name": "coeur-symptom-helper",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run check-locales && vite build",
+    "check-locales": "node scripts/check-locales.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "i18next": "^23.16.8",
+    "jspdf": "^2.5.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^15.7.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

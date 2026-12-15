@@ -1,0 +1,412 @@
+{
+  "app": {
+    "title": "Coeur · Décrivez ce que vous ressentez",
+    "skipLink": "Aller à votre phrase",
+    "privacyNote": "Rien de ce que vous choisissez ici n'est enregistré. Cet outil vous aide à décrire ce que vous ressentez pour mieux le communiquer à votre professionnel de la santé. Il ne sert pas à poser un autodiagnostic.",
+    "settingsButton": "Paramètres",
+    "exportButton": "Exporter",
+    "close": "Fermer"
+  },
+  "greeting": {
+    "text": "Bonjour! Je suis Coeur, votre sympathique robot assistant du site! Cliquez sur les parties de mon corps pour montrer où vous avez mal.",
+    "close": "Fermer le message de Coeur"
+  },
+  "search": {
+    "placeholder": "Rechercher un mot-clé…",
+    "label": "Rechercher une partie du corps ou une sensation",
+    "typePlace": "endroit",
+    "typeFeeling": "sensation",
+    "noMatches": "Aucun résultat. Essayez un autre mot."
+  },
+  "robot": {
+    "alt": "Coeur, un robot rouge avec un cœur sur la poitrine",
+    "plateLabel": "{{place}} de Coeur",
+    "caption": "Cliquez pour choisir les endroits où vous ressentez un inconfort",
+    "rightShort": "D",
+    "leftShort": "G"
+  },
+  "sentence": {
+    "header": "Je ressens…",
+    "main": "<feeling/> dans <places/>",
+    "placesEmpty": "[cliquez sur Coeur]",
+    "placesFilled": "[{{places}}.]",
+    "chooseFeeling": "choisir une sensation",
+    "feelingLabel": "Qu'est-ce que vous ressentez?",
+    "chosenPlaces": "Endroits choisis",
+    "remove": "(retirer)",
+    "removeLine": "Retirer cette ligne",
+    "additionalOptions": "Options supplémentaires :",
+    "severity": "Sur une échelle de 0 à 10, c'est un <value/><hint/>.",
+    "severityHint": " ({{hint}})",
+    "severityLabel": "Quelle est l'intensité, de 0 à 10?",
+    "severityPlaceholder": "chiffre",
+    "severityOption": "{{value}} – {{hint}}",
+    "onset": "Ça a commencé <value/>.",
+    "onsetLabel": "Quand est-ce que ça a commencé?",
+    "onsetPlaceholder": "quand?",
+    "worse": "Ce qui l'aggrave : <items/>",
+    "better": "Ce qui le soulage : <items/>",
+    "addWorseLabel": "Ajouter quelque chose qui l'aggrave",
+    "addBetterLabel": "Ajouter quelque chose qui le soulage",
+    "otherWorseLabel": "Autre chose qui l'aggrave",
+    "otherBetterLabel": "Autre chose qui le soulage",
+    "otherLabel": "Autres détails",
+    "otherPlaceholder": "Décrivez tout autre détail ici"
+  },
+  "detailKinds": {
+    "severity": "Intensité",
+    "onset": "Début",
+    "worse": "Ce qui l'aggrave",
+    "better": "Ce qui le soulage",
+    "other": "Autre"
+  },
+  "pill": {
+    "other": "Autre (à écrire vous-même)",
+    "typeHere": "écrivez ici",
+    "ownWords": "{{label}} (vos propres mots)",
+    "add": "+ ajouter"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "largerText": "Texte plus grand",
+    "showOutlines": "Afficher le contour des plaques",
+    "startOver": "Recommencer",
+    "replayGreeting": "Revoir le message de Coeur"
+  },
+  "export": {
+    "title": "Exporter",
+    "copy": "Copier le texte",
+    "copied": "Copié!",
+    "txt": "Exporter en .TXT",
+    "pdf": "Exporter en .PDF",
+    "empty": "Rien à exporter pour l'instant. Cliquez sur Coeur là où vous ressentez un inconfort et choisissez d'abord une sensation.",
+    "documentTitle": "Ce que je ressens",
+    "fileName": "ce-que-je-ressens"
+  },
+  "summary": {
+    "main": "Je ressens {{feeling}} dans {{places}}.",
+    "feelingMissing": "(sensation non choisie)",
+    "placesMissing": "(endroit non choisi)",
+    "severity": "Sur une échelle de 0 à 10, c'est un {{value}}{{hint}}.",
+    "onset": "Ça a commencé {{value}}.",
+    "worse": "Ce qui l'aggrave : {{items}}.",
+    "better": "Ce qui le soulage : {{items}}."
+  },
+  "places": {
+    "head": {
+      "label": "tête",
+      "inSentence": "ma tête",
+      "keywords": [
+        "visage",
+        "front",
+        "tempe",
+        "crâne",
+        "œil",
+        "yeux",
+        "oreille",
+        "mâchoire",
+        "dents",
+        "mal de tête",
+        "migraine"
+      ]
+    },
+    "neck": {
+      "label": "cou",
+      "inSentence": "mon cou",
+      "keywords": [
+        "gorge",
+        "nuque"
+      ]
+    },
+    "chest": {
+      "label": "poitrine",
+      "inSentence": "ma poitrine",
+      "keywords": [
+        "cœur",
+        "seins",
+        "côtes",
+        "poumons",
+        "sternum",
+        "clavicule"
+      ]
+    },
+    "abdomen": {
+      "label": "ventre",
+      "inSentence": "mon ventre",
+      "keywords": [
+        "abdomen",
+        "estomac",
+        "bedaine",
+        "taille"
+      ]
+    },
+    "pelvis": {
+      "label": "hanches et bassin",
+      "inSentence": "mes hanches et mon bassin",
+      "keywords": [
+        "hanche",
+        "aine",
+        "vessie"
+      ]
+    },
+    "right-upper-arm": {
+      "label": "haut du bras droit",
+      "inSentence": "le haut de mon bras droit",
+      "keywords": [
+        "épaule",
+        "biceps",
+        "triceps",
+        "bras"
+      ]
+    },
+    "left-upper-arm": {
+      "label": "haut du bras gauche",
+      "inSentence": "le haut de mon bras gauche",
+      "keywords": [
+        "épaule",
+        "biceps",
+        "triceps",
+        "bras"
+      ]
+    },
+    "right-forearm": {
+      "label": "avant-bras droit",
+      "inSentence": "mon avant-bras droit",
+      "keywords": [
+        "coude",
+        "bras"
+      ]
+    },
+    "left-forearm": {
+      "label": "avant-bras gauche",
+      "inSentence": "mon avant-bras gauche",
+      "keywords": [
+        "coude",
+        "bras"
+      ]
+    },
+    "right-hand": {
+      "label": "main droite",
+      "inSentence": "ma main droite",
+      "keywords": [
+        "poignet",
+        "doigt",
+        "paume",
+        "pouce",
+        "jointure"
+      ]
+    },
+    "left-hand": {
+      "label": "main gauche",
+      "inSentence": "ma main gauche",
+      "keywords": [
+        "poignet",
+        "doigt",
+        "paume",
+        "pouce",
+        "jointure"
+      ]
+    },
+    "right-thigh": {
+      "label": "cuisse droite",
+      "inSentence": "ma cuisse droite",
+      "keywords": [
+        "ischio-jambier",
+        "quadriceps",
+        "jambe"
+      ]
+    },
+    "left-thigh": {
+      "label": "cuisse gauche",
+      "inSentence": "ma cuisse gauche",
+      "keywords": [
+        "ischio-jambier",
+        "quadriceps",
+        "jambe"
+      ]
+    },
+    "right-knee": {
+      "label": "genou droit",
+      "inSentence": "mon genou droit",
+      "keywords": [
+        "rotule",
+        "jambe"
+      ]
+    },
+    "left-knee": {
+      "label": "genou gauche",
+      "inSentence": "mon genou gauche",
+      "keywords": [
+        "rotule",
+        "jambe"
+      ]
+    },
+    "right-shin": {
+      "label": "bas de la jambe droite",
+      "inSentence": "le bas de ma jambe droite",
+      "keywords": [
+        "tibia",
+        "mollet",
+        "jambe"
+      ]
+    },
+    "left-shin": {
+      "label": "bas de la jambe gauche",
+      "inSentence": "le bas de ma jambe gauche",
+      "keywords": [
+        "tibia",
+        "mollet",
+        "jambe"
+      ]
+    },
+    "right-foot": {
+      "label": "pied droit",
+      "inSentence": "mon pied droit",
+      "keywords": [
+        "pieds",
+        "cheville",
+        "orteil",
+        "talon"
+      ]
+    },
+    "left-foot": {
+      "label": "pied gauche",
+      "inSentence": "mon pied gauche",
+      "keywords": [
+        "pieds",
+        "cheville",
+        "orteil",
+        "talon"
+      ]
+    }
+  },
+  "sensations": {
+    "stabbing": {
+      "text": "une douleur lancinante",
+      "keywords": [
+        "poignard",
+        "couteau",
+        "coup"
+      ]
+    },
+    "sharp": {
+      "text": "une douleur vive",
+      "keywords": [
+        "aiguë",
+        "fulgurante"
+      ]
+    },
+    "dull": {
+      "text": "une douleur sourde",
+      "keywords": [
+        "courbature",
+        "endolori",
+        "mal"
+      ]
+    },
+    "throbbing": {
+      "text": "une douleur pulsatile",
+      "keywords": [
+        "élancement",
+        "battement",
+        "pulsation"
+      ]
+    },
+    "burning": {
+      "text": "une sensation de brûlure",
+      "keywords": [
+        "brûle",
+        "chaud"
+      ]
+    },
+    "pressure": {
+      "text": "une pression",
+      "keywords": [
+        "serrement",
+        "oppression",
+        "lourdeur"
+      ]
+    },
+    "cramping": {
+      "text": "des crampes",
+      "keywords": [
+        "crampe",
+        "spasme"
+      ]
+    },
+    "tingling": {
+      "text": "des picotements",
+      "keywords": [
+        "fourmillements",
+        "fourmis"
+      ]
+    },
+    "numbness": {
+      "text": "un engourdissement",
+      "keywords": [
+        "engourdi",
+        "insensible"
+      ]
+    },
+    "stiffness": {
+      "text": "une raideur",
+      "keywords": [
+        "raide"
+      ]
+    },
+    "weakness": {
+      "text": "une faiblesse",
+      "keywords": [
+        "faible"
+      ]
+    },
+    "itching": {
+      "text": "des démangeaisons",
+      "keywords": [
+        "démange",
+        "gratte"
+      ]
+    },
+    "swelling": {
+      "text": "un gonflement",
+      "keywords": [
+        "enflure",
+        "enflé",
+        "gonflé"
+      ]
+    }
+  },
+  "severityHints": {
+    "none": "aucune douleur",
+    "mild": "légère",
+    "moderate": "modérée",
+    "severe": "forte",
+    "worst": "la pire imaginable"
+  },
+  "onset": {
+    "today": "aujourd'hui",
+    "yesterday": "hier",
+    "days": "il y a quelques jours",
+    "week": "il y a environ une semaine",
+    "weeks": "il y a quelques semaines",
+    "months": "il y a quelques mois",
+    "year": "il y a plus d'un an"
+  },
+  "triggers": {
+    "moving": "bouger",
+    "resting": "me reposer",
+    "walking": "marcher",
+    "standing": "rester debout",
+    "sitting": "rester assis",
+    "lying": "m'allonger",
+    "eating": "manger",
+    "breathing": "respirer profondément",
+    "touching": "le toucher",
+    "night": "la nuit",
+    "morning": "le matin",
+    "heat": "la chaleur",
+    "cold": "la glace ou le froid",
+    "medication": "prendre des médicaments"
+  }
+}

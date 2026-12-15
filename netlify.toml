@@ -1,0 +1,8 @@
+# Netlify reads this file automatically when the GitHub repository is
+# connected, so no build settings need to be typed into the dashboard.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

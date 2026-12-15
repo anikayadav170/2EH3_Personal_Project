@@ -1,0 +1,334 @@
+/* Colours taken from the Figma mockup ("Revised Colour Palate"). */
+:root {
+  --navy: #32295c;
+  --blue: #a0cff4;
+  --blue-bright: #399fee;
+  --red: #cf1236;
+  --coral: #ed5055;
+  --grey: #eaeaea;
+  --white: #ffffff;
+  --radius: 25px;
+  --shadow-offset: 10px;
+  font-family: 'Josefin Sans', system-ui, sans-serif;
+  color: var(--navy);
+  background: var(--white);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+
+.app { font-size: 1.15rem; min-height: 100vh; }
+.app.large-text { font-size: 1.4rem; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.skip-link { position: absolute; left: -999px; top: 0; }
+.skip-link:focus { left: 1rem; top: 1rem; background: var(--navy); color: var(--white); padding: .5rem 1rem; border-radius: 8px; z-index: 10; }
+
+:focus-visible { outline: 3px solid var(--blue-bright); outline-offset: 3px; }
+
+/* ---------- Layout: robot on the left, sentence on the right ---------- */
+.layout {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 48px 48px;
+  display: grid;
+  grid-template-columns: minmax(300px, 600px) minmax(320px, 460px);
+  justify-content: space-between;
+  gap: 48px;
+}
+.column { display: flex; flex-direction: column; gap: 32px; min-width: 0; }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; padding: 16px 20px 40px; gap: 28px; }
+  /* On a phone, keep the sentence visible near the top. */
+  .column--right { order: -1; }
+}
+
+/* ---------- Navy "shadow" offset used on cards, as in the mockup ---------- */
+.offset-shadow,
+.search-box,
+.sentence-card {
+  box-shadow: calc(var(--shadow-offset) * -0.7) var(--shadow-offset) 0 var(--navy);
+}
+
+/* ---------- Search ---------- */
+.search { position: relative; max-width: 380px; }
+.search-box {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--blue);
+  border-radius: var(--radius);
+  padding: 10px 18px;
+}
+.search-icon { width: 30px; height: 30px; flex: none; }
+.search-box input {
+  border: none; background: transparent; outline: none;
+  font-weight: 600; font-size: 1.25em; width: 100%;
+  padding-top: 4px;
+}
+.search-box input::placeholder { color: var(--navy); opacity: .9; }
+.search-results {
+  position: absolute; z-index: 5; left: 0; right: 0; top: calc(100% + 16px);
+  margin: 0; padding: 6px; list-style: none;
+  background: var(--white); border: 3px solid var(--navy); border-radius: 16px;
+}
+.search-results li { padding: 8px 10px; border-radius: 10px; cursor: pointer; }
+.search-results li.is-active { background: var(--grey); }
+.search-empty { cursor: default !important; opacity: .7; }
+.search-type {
+  font-size: .7em; text-transform: uppercase; letter-spacing: .05em; font-weight: 700;
+  padding: 3px 8px 1px; border-radius: 999px; margin-right: 6px;
+}
+.search-type--place { background: var(--blue); }
+.search-type--feeling { background: var(--coral); color: var(--white); }
+
+/* ---------- Robot card ---------- */
+.robot-card {
+  border: 8px solid var(--navy);
+  border-radius: 22px;
+  padding: 24px 24px 12px;
+  align-self: center;
+  width: min(100%, 520px);
+}
+.robot-stage { position: relative; width: 100%; user-select: none; container-type: inline-size; }
+.robot-image { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+.plate {
+  position: absolute;
+  padding: 0; margin: 0; border: none; background: none;
+  cursor: pointer;
+  border-radius: 28%;
+}
+.plate-image,
+.plate-placeholder {
+  display: block; width: 100%; height: 100%;
+  border-radius: inherit;
+}
+/* Blank placeholder slot: invisible until hovered or chosen. */
+.plate-placeholder { border: 3px dashed transparent; transition: background-color .15s, border-color .15s; }
+.plate.show-outline .plate-placeholder { border-color: rgba(50, 41, 92, .55); }
+.plate:hover .plate-placeholder,
+.plate:focus-visible .plate-placeholder {
+  background: rgba(160, 207, 244, .55);
+  border-color: var(--navy);
+}
+.plate.is-selected .plate-placeholder {
+  background: rgba(160, 207, 244, .8);
+  border-color: var(--navy);
+  border-style: solid;
+}
+.plate:focus-visible { outline-offset: 0; }
+
+.side-label {
+  position: absolute; top: 2%;
+  font-weight: 700; font-size: .9em; opacity: .55;
+}
+.side-label--right { left: 2%; }
+.side-label--left { right: 2%; }
+
+.robot-caption {
+  text-align: center; margin: 12px 0 0; font-weight: 600;
+  min-height: 1.4em;
+}
+.robot-caption.is-part::first-letter { text-transform: uppercase; }
+
+/* ---------- Sentence card ---------- */
+.sentence-card {
+  background: var(--grey);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-left: var(--shadow-offset);
+}
+.sentence-header {
+  margin: 0;
+  background: var(--blue);
+  border-radius: var(--radius);
+  padding: 22px 24px 16px;
+  font-size: 1.45em;
+  font-weight: 700;
+}
+.sentence-body { padding: 18px 24px 8px; }
+.sentence-line {
+  font-weight: 700; font-size: 1.3em; line-height: 1.9;
+  margin: 0 0 6px;
+}
+.location { color: var(--blue-bright); text-transform: uppercase; }
+.location.is-empty { opacity: .8; }
+.hint { font-weight: 600; opacity: .7; font-size: .8em; }
+
+/* Pill dropdowns */
+.pill {
+  position: relative;
+  display: inline-flex; align-items: center; gap: 6px;
+  border-radius: 999px;
+  padding: 2px 12px 0 14px;
+  background: var(--blue);
+  text-transform: uppercase;
+  line-height: 1.6;
+  vertical-align: baseline;
+  cursor: pointer;
+}
+.pill--red { color: var(--red); }
+.pill--blue { color: var(--navy); background: var(--white); border: 2px solid var(--blue); }
+.pill.is-empty { color: var(--navy); opacity: .85; font-style: normal; }
+.pill .chevron { width: .9em; height: .9em; flex: none; color: var(--navy); margin-top: -3px; }
+.pill select {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  opacity: 0; cursor: pointer; text-transform: none;
+}
+.pill:focus-within { outline: 3px solid var(--blue-bright); outline-offset: 2px; }
+
+.location-chips { list-style: none; padding: 0; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  border: 2px solid var(--navy); background: var(--white);
+  border-radius: 999px; padding: 3px 10px 1px; font-size: .85em; font-weight: 600;
+  cursor: pointer;
+}
+/* Sentence case ("Left forearm"), which reads correctly in every language. */
+.chip:not(.chip--inline)::first-letter { text-transform: uppercase; }
+.chip:hover { background: var(--blue); }
+.chip--inline { font-size: .7em; margin-right: 6px; vertical-align: middle; text-transform: none; }
+
+.detail-line { display: flex; gap: 8px; align-items: flex-start; font-size: 1.1em; }
+.detail-content { flex: 1; }
+.remove-detail {
+  border: none; background: none; cursor: pointer; font-size: 1.2em; line-height: 1.6;
+  opacity: .5; padding: 0 4px;
+}
+.remove-detail:hover { opacity: 1; }
+
+.notes { display: block; }
+.notes textarea {
+  display: block; width: 100%; margin-top: 4px;
+  border: 2px solid var(--blue); border-radius: 14px; padding: 10px;
+  font-weight: 400; font-size: .8em; line-height: 1.4; background: var(--white); resize: vertical;
+}
+
+.add-details { padding: 6px 24px 22px; }
+.add-details-title { margin: 8px 0; font-size: .9em; font-weight: 600; opacity: .8; }
+.add-details-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.add-button {
+  border: 2px dashed var(--navy); background: transparent; border-radius: 999px;
+  padding: 6px 12px 3px; cursor: pointer; font-size: .85em; font-weight: 600;
+}
+.add-button:hover { background: var(--white); border-style: solid; }
+
+/* ---------- Round buttons ---------- */
+.round-buttons { display: flex; justify-content: flex-end; gap: 16px; margin-top: -8px; }
+.round-button {
+  width: 72px; height: 72px; border-radius: 50%;
+  border: none; cursor: pointer;
+  background: var(--blue); color: var(--navy);
+  box-shadow: -4px 4px 0 var(--navy);
+  display: grid; place-items: center;
+  transition: transform .1s;
+}
+.round-button svg { width: 42px; height: 42px; }
+.round-button:hover { transform: translateY(-2px); }
+.round-button:active { transform: translateY(1px); box-shadow: -2px 2px 0 var(--navy); }
+
+.privacy-note { font-size: .8em; opacity: .75; margin: 0; line-height: 1.4; }
+
+/* ---------- Dialogs ---------- */
+.dialog {
+  border: 6px solid var(--navy); border-radius: 22px; padding: 0;
+  width: min(92vw, 520px); color: var(--navy);
+}
+.dialog::backdrop { background: rgba(30, 30, 30, .55); }
+.dialog-inner { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 14px; }
+.dialog-header { display: flex; justify-content: space-between; align-items: center; }
+.dialog-header h2 { margin: 0; font-size: 1.3em; }
+.close-button { border: none; background: none; font-size: 2em; cursor: pointer; line-height: 1; }
+.toggle { display: flex; gap: 10px; align-items: center; font-weight: 600; cursor: pointer; }
+.toggle input { width: 22px; height: 22px; accent-color: var(--navy); }
+.text-button {
+  align-self: flex-start;
+  border: none; border-radius: 999px; background: var(--blue);
+  padding: 10px 18px 7px; font-weight: 700; cursor: pointer;
+  box-shadow: -3px 3px 0 var(--navy);
+}
+.text-button.danger { background: var(--coral); color: var(--white); }
+.dialog-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.setting-select { display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
+.setting-select select {
+  border: 3px solid var(--navy); border-radius: 12px; padding: 8px 10px 6px;
+  background: var(--white); font-weight: 600; max-width: 240px;
+}
+.summary-text {
+  margin: 0; background: var(--grey); border-radius: 16px; padding: 14px 18px;
+  font-weight: 600; font-size: 1.1em; line-height: 1.5;
+}
+.summary-text p { margin: 0 0 6px; }
+
+/* Pill in "Other" mode: the person types their own words. */
+.pill--custom { padding-right: 6px; }
+.pill-input {
+  border: none; background: transparent; outline: none;
+  font-weight: 700; text-transform: none; color: inherit; padding: 2px 0 0;
+  min-width: 0;
+}
+.pill-input::placeholder { color: var(--navy); opacity: .5; }
+.pill-chevron-select { position: relative; display: inline-flex; align-items: center; padding: 0 6px; }
+.chip--custom { display: inline-flex; align-items: center; gap: 2px; cursor: default; }
+.chip--custom input { border: none; background: transparent; outline: none; font-weight: 600; padding: 0; }
+.chip--custom button { border: none; background: none; cursor: pointer; padding: 0 2px; font-weight: 700; font-size: 1.2em; line-height: 1; }
+
+/* ---------- Coeur's speech bubble ---------- */
+/* Percentages are of Coeur's image, so it stays lined up at any size.
+   Coeur's mouth: right corner at about 53.5% across, 19.2% down. */
+.greeting-wrap {
+  position: absolute; inset: 0;
+  z-index: 3;
+  pointer-events: none;           /* plates under it stay clickable */
+  animation: greeting-in .5s ease-out both;
+  transition: opacity .6s ease, transform .6s ease; /* FADE_MS in Greeting.jsx */
+}
+.greeting-wrap.is-fading { opacity: 0; transform: translateY(-6px); }
+.greeting-wrap.is-fading * { pointer-events: none !important; }
+
+.greeting {
+  position: absolute;
+  left: 64%;                      /* just past the right edge of Coeur's face */
+  bottom: 78%;                    /* bubble ends just below mouth height */
+  /* Sized from Coeur's width (cqw), so it ends inside the card at any size. */
+  width: calc(36cqw + 20px);
+  pointer-events: auto;
+  background: var(--white);
+  border: 4px solid var(--navy);
+  border-radius: 22px;
+  padding: 10px 12px 10px 14px;
+  box-shadow: -6px 6px 0 var(--navy);
+  font-weight: 600;
+  font-size: clamp(11px, 3.2cqw, 15px);
+  line-height: 1.3;
+}
+.greeting-tail {
+  position: absolute;
+  left: 53.5%;                    /* tip: right corner of Coeur's mouth */
+  width: calc(10.5% + 4px);       /* reaches just inside the bubble's border */
+  top: 13.5%;
+  height: 6.5%;
+  overflow: visible;
+}
+.greeting-text { margin: 0; }
+.greeting-close {
+  position: absolute; top: -13px; right: -13px;   /* badge on the corner */
+  width: 30px; height: 30px; border-radius: 50%;
+  border: 3px solid var(--navy); background: var(--blue); color: var(--navy);
+  cursor: pointer;
+  display: grid; place-items: center; padding: 0;
+}
+.greeting-close svg { width: 14px; height: 14px; }
+.greeting-close:hover { background: var(--grey); }
+
+@keyframes greeting-in {
+  from { opacity: 0; transform: translateY(8px) scale(.97); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .greeting-wrap { animation: none; transition: opacity .6s ease; }
+  .greeting-wrap.is-fading { transform: none; }
+}

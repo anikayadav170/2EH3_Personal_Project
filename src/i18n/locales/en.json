@@ -1,0 +1,412 @@
+{
+  "app": {
+    "title": "Coeur · Describe how you feel",
+    "skipLink": "Skip to your sentence",
+    "privacyNote": "Nothing you choose here is saved. This tool is to help describe how you feel so you can better communicate it to your healthcare provider. It is not for auto-diagnosis.",
+    "settingsButton": "Settings",
+    "exportButton": "Export",
+    "close": "Close"
+  },
+  "greeting": {
+    "text": "Hi! I'm Coeur, your friendly website robot assistant! Click on my body parts to show where you feel pain.",
+    "close": "Close Coeur's message"
+  },
+  "search": {
+    "placeholder": "Search keyword…",
+    "label": "Search for a body part or a feeling",
+    "typePlace": "place",
+    "typeFeeling": "feeling",
+    "noMatches": "No matches. Try another word."
+  },
+  "robot": {
+    "alt": "Coeur, a red robot with a heart on its chest",
+    "plateLabel": "Coeur's {{place}}",
+    "caption": "Click to select locations where you feel discomfort",
+    "rightShort": "R",
+    "leftShort": "L"
+  },
+  "sentence": {
+    "header": "I feel…",
+    "main": "<feeling/> in my <places/>",
+    "placesEmpty": "[click Coeur]",
+    "placesFilled": "[{{places}}.]",
+    "chooseFeeling": "choose a feeling",
+    "feelingLabel": "What does it feel like?",
+    "chosenPlaces": "Places you chose",
+    "remove": "(remove)",
+    "removeLine": "Remove this line",
+    "additionalOptions": "Additional options:",
+    "severity": "On a scale of 0 to 10, it's a <value/><hint/>.",
+    "severityHint": " ({{hint}})",
+    "severityLabel": "How strong is it, from 0 to 10?",
+    "severityPlaceholder": "number",
+    "severityOption": "{{value}} – {{hint}}",
+    "onset": "It started <value/>.",
+    "onsetLabel": "When did it start?",
+    "onsetPlaceholder": "when?",
+    "worse": "What makes it worse: <items/>",
+    "better": "What makes it better: <items/>",
+    "addWorseLabel": "Add something that makes it worse",
+    "addBetterLabel": "Add something that makes it better",
+    "otherWorseLabel": "Something else that makes it worse",
+    "otherBetterLabel": "Something else that makes it better",
+    "otherLabel": "Other details",
+    "otherPlaceholder": "Describe anything else here"
+  },
+  "detailKinds": {
+    "severity": "How strong",
+    "onset": "When it started",
+    "worse": "What makes it worse",
+    "better": "What makes it better",
+    "other": "Other"
+  },
+  "pill": {
+    "other": "Other (type your own)",
+    "typeHere": "type here",
+    "ownWords": "{{label}} (your own words)",
+    "add": "+ add"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "largerText": "Larger text",
+    "showOutlines": "Show body plate outlines",
+    "startOver": "Start over",
+    "replayGreeting": "Show Coeur's greeting again"
+  },
+  "export": {
+    "title": "Export",
+    "copy": "Copy text",
+    "copied": "Copied!",
+    "txt": "Export as .TXT",
+    "pdf": "Export as .PDF",
+    "empty": "Nothing to export yet. Click Coeur where you feel discomfort and choose a feeling first.",
+    "documentTitle": "How I feel",
+    "fileName": "how-i-feel"
+  },
+  "summary": {
+    "main": "I feel {{feeling}} in my {{places}}.",
+    "feelingMissing": "(feeling not chosen)",
+    "placesMissing": "(place not chosen)",
+    "severity": "On a scale of 0 to 10, it's a {{value}}{{hint}}.",
+    "onset": "It started {{value}}.",
+    "worse": "What makes it worse: {{items}}.",
+    "better": "What makes it better: {{items}}."
+  },
+  "places": {
+    "head": {
+      "label": "head",
+      "inSentence": "head",
+      "keywords": [
+        "face",
+        "forehead",
+        "temple",
+        "skull",
+        "eye",
+        "ear",
+        "jaw",
+        "teeth",
+        "headache",
+        "migraine"
+      ]
+    },
+    "neck": {
+      "label": "neck",
+      "inSentence": "neck",
+      "keywords": [
+        "throat"
+      ]
+    },
+    "chest": {
+      "label": "chest",
+      "inSentence": "chest",
+      "keywords": [
+        "heart",
+        "breast",
+        "ribs",
+        "lungs",
+        "sternum",
+        "collarbone"
+      ]
+    },
+    "abdomen": {
+      "label": "stomach",
+      "inSentence": "stomach",
+      "keywords": [
+        "abdomen",
+        "belly",
+        "tummy",
+        "gut",
+        "waist"
+      ]
+    },
+    "pelvis": {
+      "label": "hips and pelvis",
+      "inSentence": "hips and pelvis",
+      "keywords": [
+        "hip",
+        "groin",
+        "bladder"
+      ]
+    },
+    "right-upper-arm": {
+      "label": "right upper arm",
+      "inSentence": "right upper arm",
+      "keywords": [
+        "shoulder",
+        "bicep",
+        "tricep",
+        "arm"
+      ]
+    },
+    "left-upper-arm": {
+      "label": "left upper arm",
+      "inSentence": "left upper arm",
+      "keywords": [
+        "shoulder",
+        "bicep",
+        "tricep",
+        "arm"
+      ]
+    },
+    "right-forearm": {
+      "label": "right forearm",
+      "inSentence": "right forearm",
+      "keywords": [
+        "elbow",
+        "arm"
+      ]
+    },
+    "left-forearm": {
+      "label": "left forearm",
+      "inSentence": "left forearm",
+      "keywords": [
+        "elbow",
+        "arm"
+      ]
+    },
+    "right-hand": {
+      "label": "right hand",
+      "inSentence": "right hand",
+      "keywords": [
+        "wrist",
+        "finger",
+        "palm",
+        "thumb",
+        "knuckle"
+      ]
+    },
+    "left-hand": {
+      "label": "left hand",
+      "inSentence": "left hand",
+      "keywords": [
+        "wrist",
+        "finger",
+        "palm",
+        "thumb",
+        "knuckle"
+      ]
+    },
+    "right-thigh": {
+      "label": "right thigh",
+      "inSentence": "right thigh",
+      "keywords": [
+        "upper leg",
+        "hamstring",
+        "quad",
+        "leg"
+      ]
+    },
+    "left-thigh": {
+      "label": "left thigh",
+      "inSentence": "left thigh",
+      "keywords": [
+        "upper leg",
+        "hamstring",
+        "quad",
+        "leg"
+      ]
+    },
+    "right-knee": {
+      "label": "right knee",
+      "inSentence": "right knee",
+      "keywords": [
+        "kneecap",
+        "leg"
+      ]
+    },
+    "left-knee": {
+      "label": "left knee",
+      "inSentence": "left knee",
+      "keywords": [
+        "kneecap",
+        "leg"
+      ]
+    },
+    "right-shin": {
+      "label": "right lower leg",
+      "inSentence": "right lower leg",
+      "keywords": [
+        "shin",
+        "calf",
+        "leg"
+      ]
+    },
+    "left-shin": {
+      "label": "left lower leg",
+      "inSentence": "left lower leg",
+      "keywords": [
+        "shin",
+        "calf",
+        "leg"
+      ]
+    },
+    "right-foot": {
+      "label": "right foot",
+      "inSentence": "right foot",
+      "keywords": [
+        "feet",
+        "ankle",
+        "toe",
+        "heel"
+      ]
+    },
+    "left-foot": {
+      "label": "left foot",
+      "inSentence": "left foot",
+      "keywords": [
+        "feet",
+        "ankle",
+        "toe",
+        "heel"
+      ]
+    }
+  },
+  "sensations": {
+    "stabbing": {
+      "text": "a stabbing pain",
+      "keywords": [
+        "stab",
+        "knife"
+      ]
+    },
+    "sharp": {
+      "text": "a sharp pain",
+      "keywords": [
+        "sharp",
+        "shooting"
+      ]
+    },
+    "dull": {
+      "text": "a dull ache",
+      "keywords": [
+        "ache",
+        "aching",
+        "sore"
+      ]
+    },
+    "throbbing": {
+      "text": "a throbbing pain",
+      "keywords": [
+        "throb",
+        "pounding",
+        "pulsing"
+      ]
+    },
+    "burning": {
+      "text": "a burning feeling",
+      "keywords": [
+        "burn",
+        "hot"
+      ]
+    },
+    "pressure": {
+      "text": "pressure",
+      "keywords": [
+        "tight",
+        "squeezing",
+        "heavy"
+      ]
+    },
+    "cramping": {
+      "text": "cramping",
+      "keywords": [
+        "cramp",
+        "spasm"
+      ]
+    },
+    "tingling": {
+      "text": "tingling",
+      "keywords": [
+        "tingle",
+        "pins and needles"
+      ]
+    },
+    "numbness": {
+      "text": "numbness",
+      "keywords": [
+        "numb",
+        "no feeling"
+      ]
+    },
+    "stiffness": {
+      "text": "stiffness",
+      "keywords": [
+        "stiff"
+      ]
+    },
+    "weakness": {
+      "text": "weakness",
+      "keywords": [
+        "weak"
+      ]
+    },
+    "itching": {
+      "text": "itching",
+      "keywords": [
+        "itch",
+        "itchy"
+      ]
+    },
+    "swelling": {
+      "text": "swelling",
+      "keywords": [
+        "swell",
+        "swollen",
+        "puffy"
+      ]
+    }
+  },
+  "severityHints": {
+    "none": "no pain",
+    "mild": "mild",
+    "moderate": "moderate",
+    "severe": "severe",
+    "worst": "worst imaginable"
+  },
+  "onset": {
+    "today": "today",
+    "yesterday": "yesterday",
+    "days": "a few days ago",
+    "week": "about a week ago",
+    "weeks": "a few weeks ago",
+    "months": "a few months ago",
+    "year": "over a year ago"
+  },
+  "triggers": {
+    "moving": "moving",
+    "resting": "resting",
+    "walking": "walking",
+    "standing": "standing",
+    "sitting": "sitting",
+    "lying": "lying down",
+    "eating": "eating",
+    "breathing": "breathing deeply",
+    "touching": "touching it",
+    "night": "at night",
+    "morning": "in the morning",
+    "heat": "using heat",
+    "cold": "using ice or cold",
+    "medication": "taking medication"
+  }
+}
