@@ -2,8 +2,8 @@
 
 A website that helps people describe symptoms to a health practitioner. You tap
 where it hurts on Coeur the robot, choose words for how it feels, and the
-"I feel…" sentence builds itself from **only your choices and your own words**.
-Nothing is invented for you, nothing is diagnosed, and nothing is saved or sent.
+"I feel…" sentence builds itself from **only your choices and words**.
+Nothing is saved or sent, it is not a tool for auto-diagnosis.
 
 Built with React + Vite. 2EH3 personal project.
 
